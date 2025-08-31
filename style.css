@@ -1,0 +1,171 @@
+/* Minimal clean style */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: "Poppins", sans-serif;
+
+}
+
+body {
+
+  color: #333;
+
+  line-height: 1.6;
+
+  background: #f9f9f9;
+
+}
+
+header {
+
+  background: white;
+
+  padding: 1rem 2rem;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+}
+
+.logo {
+
+  font-size: 1.3rem;
+
+  font-weight: bold;
+
+}
+
+.nav-links {
+
+  display: flex;
+
+  list-style: none;
+
+  gap: 1rem;
+
+}
+
+.nav-links a {
+
+  text-decoration: none;
+
+  color: #333;
+
+  transition: color 0.3s;
+
+}
+
+.nav-links a:hover {
+
+  color: #0077ff;
+
+}
+
+.hero {
+
+  text-align: center;
+
+  padding: 4rem 2rem;
+
+  background: #fff;
+
+}
+
+.hero h2 {
+
+  font-size: 2rem;
+
+}
+
+.hero span {
+
+  color: #0077ff;
+
+}
+
+.hero button {
+
+  margin-top: 1rem;
+
+  padding: 0.7rem 1.5rem;
+
+  border: none;
+
+  background: #0077ff;
+
+  color: white;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+.hero button:hover {
+
+  background: #005fcc;
+
+}
+
+section {
+
+  padding: 3rem 2rem;
+
+  max-width: 900px;
+
+  margin: auto;
+
+}
+
+.projects-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+  gap: 1rem;
+
+  margin-top: 1rem;
+
+}
+
+.card {
+
+  background: white;
+
+  padding: 2rem;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+
+  text-align: center;
+
+}
+
+footer {
+
+  text-align: center;
+
+  padding: 1.5rem;
+
+  background: #fff;
+
+  border-top: 1px solid #eee;
+
+}
